@@ -709,7 +709,7 @@ li {
   line-height: 1.15;
 }
 
-.stat-chip span {
+.stat-chip > span {
   font-size: 0.78rem;
   color: var(--muted);
   font-weight: 700;
@@ -1060,7 +1060,7 @@ li {
   color: var(--yellow-light);
 }
 
-.birthday-price span {
+.birthday-price > span {
   font-size: 0.96rem;
   color: #F4F7FC;
   font-weight: 700;
@@ -1664,7 +1664,7 @@ li {
   border: 1px solid var(--border);
 }
 
-.rekvizit-item span {
+.rekvizit-item > span {
   display: block;
   font-size: 0.78rem;
   font-weight: 800;
